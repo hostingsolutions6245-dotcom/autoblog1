@@ -83,6 +83,12 @@
       "question": "What is EDR and how does it differ from traditional antivirus?",
       "title": "EDR vs Antivirus: What Is EDR and How Does It Work?",
       "url": "https://techybio.com/edr-vs-antivirus/"
+    },
+    {
+      "date": "2026-11-29",
+      "question": "How do you build an email list from scratch for a small business?",
+      "title": "How to Build an Email List from Scratch for Small Business",
+      "url": "https://techybio.com/how-to-build-an-email-list-from-scratch/"
     }
   ],
   "images": [
@@ -107,6 +113,8 @@
     5717682,
     7693219,
     5380582,
-    5380586
+    5380586,
+    7309483,
+    10376245
   ]
 }
