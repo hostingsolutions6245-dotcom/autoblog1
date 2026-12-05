@@ -107,6 +107,12 @@
       "question": "What are account-to-account (A2A) payments and how do they work?",
       "title": "Account to Account Payments: How A2A Transfers Work",
       "url": "https://techybio.com/account-to-account-payments-guide/"
+    },
+    {
+      "date": "2026-12-05",
+      "question": "What is the difference between a payment gateway and a merchant account?",
+      "title": "Payment Gateway vs Merchant Account: Key Differences",
+      "url": "https://techybio.com/payment-gateway-vs-merchant-account/"
     }
   ],
   "images": [
@@ -139,6 +145,8 @@
     4087181,
     10376249,
     6969663,
-    7821552
+    7821552,
+    5239818,
+    8475145
   ]
 }
