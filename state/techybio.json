@@ -113,6 +113,12 @@
       "question": "What is the difference between a payment gateway and a merchant account?",
       "title": "Payment Gateway vs Merchant Account: Key Differences",
       "url": "https://techybio.com/payment-gateway-vs-merchant-account/"
+    },
+    {
+      "date": "2026-12-06",
+      "question": "What is the difference between vulnerability scanning and penetration testing?",
+      "title": "Vulnerability Scanning vs Penetration Testing: Key Differences",
+      "url": "https://techybio.com/vulnerability-scanning-vs-penetration-testing/"
     }
   ],
   "images": [
@@ -147,6 +153,8 @@
     6969663,
     7821552,
     5239818,
-    8475145
+    8475145,
+    6963098,
+    5380603
   ]
 }
