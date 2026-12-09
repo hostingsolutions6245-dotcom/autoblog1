@@ -131,6 +131,12 @@
       "question": "What is Banking-as-a-Service (BaaS) and how does it work?",
       "title": "Banking as a Service BaaS: How It Works and Differences",
       "url": "https://techybio.com/banking-as-a-service-baas-explained/"
+    },
+    {
+      "date": "2026-12-09",
+      "question": "Interchange-plus vs flat-rate pricing: Which payment processing model is better for small business?",
+      "title": "Interchange-Plus vs Flat-Rate Pricing: Which Is Better?",
+      "url": "https://techybio.com/interchange-plus-vs-flat-rate-pricing/"
     }
   ],
   "images": [
@@ -171,6 +177,8 @@
     10376033,
     8279490,
     37880101,
-    3862142
+    3862142,
+    3907161,
+    5239811
   ]
 }
