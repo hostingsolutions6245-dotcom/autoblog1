@@ -137,6 +137,12 @@
       "question": "Interchange-plus vs flat-rate pricing: Which payment processing model is better for small business?",
       "title": "Interchange-Plus vs Flat-Rate Pricing: Which Is Better?",
       "url": "https://techybio.com/interchange-plus-vs-flat-rate-pricing/"
+    },
+    {
+      "date": "2026-12-10",
+      "question": "What is Business Email Compromise (BEC) and how can businesses prevent it?",
+      "title": "Business Email Compromise Prevention: Small Business Guide",
+      "url": "https://techybio.com/business-email-compromise-prevention/"
     }
   ],
   "images": [
@@ -179,6 +185,8 @@
     37880101,
     3862142,
     3907161,
-    5239811
+    5239811,
+    8296970,
+    5900132
   ]
 }
