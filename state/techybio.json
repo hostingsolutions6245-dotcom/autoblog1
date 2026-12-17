@@ -179,6 +179,12 @@
       "question": "What are virtual cards and how do they work for business expenses?",
       "title": "Virtual Cards for Business: How They Work & Expense Guide",
       "url": "https://techybio.com/virtual-cards-for-business-expenses/"
+    },
+    {
+      "date": "2026-12-17",
+      "question": "What is PCI compliance and how do small businesses become compliant?",
+      "title": "PCI Compliance for Small Business: Step-by-Step Guide",
+      "url": "https://techybio.com/pci-compliance-for-small-business/"
     }
   ],
   "images": [
@@ -235,6 +241,8 @@
     8526403,
     14571656,
     3760081,
-    9218657
+    9218657,
+    9304567,
+    6023608
   ]
 }
