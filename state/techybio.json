@@ -185,6 +185,12 @@
       "question": "What is PCI compliance and how do small businesses become compliant?",
       "title": "PCI Compliance for Small Business: Step-by-Step Guide",
       "url": "https://techybio.com/pci-compliance-for-small-business/"
+    },
+    {
+      "date": "2026-12-18",
+      "question": "What is the difference between Red Team and Blue Team in cybersecurity?",
+      "title": "Red Team vs Blue Team Cybersecurity: Key Differences Explained",
+      "url": "https://techybio.com/red-team-vs-blue-team-cybersecurity/"
     }
   ],
   "images": [
@@ -243,6 +249,8 @@
     3760081,
     9218657,
     9304567,
-    6023608
+    6023608,
+    5473298,
+    5380596
   ]
 }
