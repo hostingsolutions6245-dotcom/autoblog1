@@ -197,6 +197,12 @@
       "question": "What is Earned Wage Access (EWA) and how does it work?",
       "title": "What Is Earned Wage Access and How Does It Work?",
       "url": "https://techybio.com/earned-wage-access-explained/"
+    },
+    {
+      "date": "2026-12-21",
+      "question": "What is tokenization in payments and how does it protect business transactions?",
+      "title": "What Is Payment Tokenization and How Does It Protect Business?",
+      "url": "https://techybio.com/what-is-payment-tokenization/"
     }
   ],
   "images": [
@@ -259,6 +265,8 @@
     5473298,
     5380596,
     8276190,
-    7947959
+    7947959,
+    8834116,
+    4968633
   ]
 }
