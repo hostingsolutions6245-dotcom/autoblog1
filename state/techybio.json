@@ -203,6 +203,12 @@
       "question": "What is tokenization in payments and how does it protect business transactions?",
       "title": "What Is Payment Tokenization and How Does It Protect Business?",
       "url": "https://techybio.com/what-is-payment-tokenization/"
+    },
+    {
+      "date": "2026-12-22",
+      "question": "What is an Incident Response Plan and how do small businesses create one?",
+      "title": "Incident Response Plan Small Business: Step-by-Step Guide",
+      "url": "https://techybio.com/incident-response-plan-small-business/"
     }
   ],
   "images": [
@@ -267,6 +273,8 @@
     8276190,
     7947959,
     8834116,
-    4968633
+    4968633,
+    9034283,
+    7876664
   ]
 }
