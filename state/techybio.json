@@ -227,6 +227,12 @@
       "question": "What is card-not-present fraud and how can small businesses prevent it?",
       "title": "What Is Card-Not-Present Fraud and Prevention Guide",
       "url": "https://techybio.com/what-is-card-not-present-fraud-small-business-prevention/"
+    },
+    {
+      "date": "2026-12-26",
+      "question": "What is the difference between MDR and MSSP?",
+      "title": "MDR vs MSSP: Key Differences for Business Cybersecurity",
+      "url": "https://techybio.com/mdr-vs-mssp-key-differences/"
     }
   ],
   "images": [
@@ -299,6 +305,8 @@
     7680681,
     7680694,
     7821529,
-    6694860
+    6694860,
+    5831263,
+    5831267
   ]
 }
