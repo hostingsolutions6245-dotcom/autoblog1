@@ -245,6 +245,12 @@
       "question": "What is the difference between credit card surcharges and convenience fees?",
       "title": "Credit Card Surcharge vs Convenience Fee: Key Differences",
       "url": "https://techybio.com/credit-card-surcharge-vs-convenience-fee/"
+    },
+    {
+      "date": "2026-12-30",
+      "question": "What is the difference between SIEM and SOAR?",
+      "title": "SIEM vs SOAR: Key Differences and How They Work Together",
+      "url": "https://techybio.com/siem-vs-soar/"
     }
   ],
   "images": [
@@ -323,6 +329,8 @@
     6172578,
     5717760,
     8475156,
-    8475161
+    8475161,
+    5380618,
+    34258667
   ]
 }
