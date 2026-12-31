@@ -251,6 +251,12 @@
       "question": "What is the difference between SIEM and SOAR?",
       "title": "SIEM vs SOAR: Key Differences and How They Work Together",
       "url": "https://techybio.com/siem-vs-soar/"
+    },
+    {
+      "date": "2026-12-31",
+      "question": "What is the difference between inbound marketing and outbound marketing?",
+      "title": "Inbound Marketing vs Outbound Marketing: Key Differences",
+      "url": "https://techybio.com/inbound-marketing-vs-outbound-marketing/"
     }
   ],
   "images": [
@@ -331,6 +337,8 @@
     8475156,
     8475161,
     5380618,
-    34258667
+    34258667,
+    7691746,
+    590022
   ]
 }
