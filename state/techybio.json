@@ -257,6 +257,12 @@
       "question": "What is the difference between inbound marketing and outbound marketing?",
       "title": "Inbound Marketing vs Outbound Marketing: Key Differences",
       "url": "https://techybio.com/inbound-marketing-vs-outbound-marketing/"
+    },
+    {
+      "date": "2027-01-01",
+      "question": "What is payment orchestration and how does it work?",
+      "title": "What Is Payment Orchestration and How Does It Work?",
+      "url": "https://techybio.com/what-is-payment-orchestration/"
     }
   ],
   "images": [
@@ -339,6 +345,8 @@
     5380618,
     34258667,
     7691746,
-    590022
+    590022,
+    6248957,
+    8636589
   ]
 }
