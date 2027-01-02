@@ -263,6 +263,12 @@
       "question": "What is payment orchestration and how does it work?",
       "title": "What Is Payment Orchestration and How Does It Work?",
       "url": "https://techybio.com/what-is-payment-orchestration/"
+    },
+    {
+      "date": "2027-01-02",
+      "question": "ACH vs Wire Transfer: What Is the Difference for Business Payments?",
+      "title": "ACH vs Wire Transfer Business Payments: Key Differences",
+      "url": "https://techybio.com/ach-vs-wire-transfer-business/"
     }
   ],
   "images": [
@@ -347,6 +353,8 @@
     7691746,
     590022,
     6248957,
-    8636589
+    8636589,
+    7792774,
+    7413856
   ]
 }
